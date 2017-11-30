@@ -16,19 +16,28 @@
 
 ### Intent ที่ใช้งาน
 * Camera
-1. MyFile myFile = new MyFile();
-2. myFile.createTempImage();
-3. photoUri = FileProvider.getUriForFile();
-4. intent.putExtra
-* Gallery
-1. Intent intent = new Intent();
-2. intent.setType("image/*");
-3. intent.setAction(Intent.ACTION_GET_CONTENT);
-* Share
-1. MyFile myFile = new MyFile();
-2. myFile.createTempImage();
-3. uri = FileProvider.getUriForFile();
-4. intent.putExtra()
+request
 
+`photoUri = FileProvider.getUriForFile(mContext, BuildConfig.APPLICATION_ID + ".provider", destination);`
+
+`intent.putExtra(MediaStore.EXTRA_OUTPUT, photoUri);`
+* Gallery
+
+request
+
+`intent.setType("image/*");`
+
+`intent.setAction(Intent.ACTION_GET_CONTENT);`
+
+response
+
+`bm = MediaStore.Images.Media.getBitmap(getApplicationContext().getContentResolver(), data.getData());`
+
+* Share
+request
+
+`Uri uri = FileProvider.getUriForFile(mContext, BuildConfig.APPLICATION_ID + ".provider", destination);`
+
+`intent.putExtra(Intent.EXTRA_STREAM, uri);`
 ### Link ของไฟล์ APK
 https://drive.google.com/a/it.kmitl.ac.th/file/d/1gYuSxRPfWj3ggYM0yVuJxcsHEYBSB6tV/view?usp=sharing
