@@ -40,7 +40,7 @@ request
 
 `intent.putExtra(Intent.EXTRA_STREAM, uri);`
 ### ผลการ Test
-![](https://lh5.googleusercontent.com/NlRSxBLSM9hUPW6q0HyKC7P-fawwMLj5Ku2f633UX4HGZjfb_2VPnhpW8S3P6d1y3bBPkMvnrTdCVX8WXLle=w1366-h637-rw)
+![](https://drive.google.com/uc?export=view&id=1L79HH7m8mmVVtHEMYOxts7EycLxB1nhw)
 ### Link ของไฟล์ APK
 https://drive.google.com/a/it.kmitl.ac.th/file/d/1gYuSxRPfWj3ggYM0yVuJxcsHEYBSB6tV/view?usp=sharing
 ### Link ของ Play Store
