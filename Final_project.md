@@ -9,10 +9,10 @@
 * save ภาพลงเครื่อง
 * share ภาพ
 ### การออกแบบหน้าจอ หรือ User Interface ในแต่ละหน้าของ app
-![](https://drive.google.com/file/d/1dYkeoqNB4zLMKUgALrPICKJ0Afbo97xZ/preview)
-![](https://lh3.googleusercontent.com/EgM_EPrzRGrX9fC_YbBRn9MvHWvP4jC7CwJagh-bHRiQECjiAAr2ehgZ5XU_J9GUzuBTRN2OujDo_hWUTXs6=w673-h617-rw)
-![](https://lh4.googleusercontent.com/0lXHanm3NTpTQrwtkkJkD_2SO8G183xzEQDNO4MZz3dXw3gW2xG7z3mF-KeyyrxGGa3RskhwRAK0bMzK4j2z=w673-h617-rw)
-![](https://lh6.googleusercontent.com/NFPnBNm9suyJHpiwJ2_j-ajVYwCCT5gmCAnBxioK_OFotW_ORDc8qVYX6OEkxnQ_Jlno3EfEgvyVipDrIcjr=w673-h617-rw)
+![](https://drive.google.com/uc?export=view&id=1dYkeoqNB4zLMKUgALrPICKJ0Afbo97xZ)
+![](https://drive.google.com/uc?export=view&id=1hgyamcnzoPEetSidF8LErY-GV1bevhR1)
+![](https://drive.google.com/uc?export=view&id=1jDqyC_OPKEVauDVtl3Zy49CHBG9y8RHO)
+![](https://drive.google.com/uc?export=view&id=1jDqyC_OPKEVauDVtl3Zy49CHBG9y8RHO)
 
 ### Intent ที่ใช้งาน
 * Camera
