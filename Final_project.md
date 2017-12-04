@@ -11,8 +11,8 @@
 ### การออกแบบหน้าจอ หรือ User Interface ในแต่ละหน้าของ app
 ![](https://drive.google.com/uc?export=view&id=1dYkeoqNB4zLMKUgALrPICKJ0Afbo97xZ)
 ![](https://drive.google.com/uc?export=view&id=1hgyamcnzoPEetSidF8LErY-GV1bevhR1)
-![](https://drive.google.com/uc?export=view&id=1jDqyC_OPKEVauDVtl3Zy49CHBG9y8RHO)
-![](https://drive.google.com/uc?export=view&id=1jDqyC_OPKEVauDVtl3Zy49CHBG9y8RHO)
+![](https://drive.google.com/uc?export=view&id=1sqDobR5LnUnuYfHGoS4hYIM1krBMTjol)
+![](https://drive.google.com/uc?export=view&id=16bqaR_F6wMk2AqQWUq27LJuc_IQpQgyk)
 
 ### Intent ที่ใช้งาน
 * Camera
