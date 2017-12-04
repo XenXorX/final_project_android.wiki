@@ -39,9 +39,11 @@ request
 `Uri uri = FileProvider.getUriForFile(mContext, BuildConfig.APPLICATION_ID + ".provider", destination);`
 
 `intent.putExtra(Intent.EXTRA_STREAM, uri);`
-### ผลการ Test
-![](https://drive.google.com/uc?export=view&id=1L79HH7m8mmVVtHEMYOxts7EycLxB1nhw)
+### Video
+https://youtu.be/E1M_1B7sZPQ
 ### Link ของไฟล์ APK
 https://drive.google.com/a/it.kmitl.ac.th/file/d/1gYuSxRPfWj3ggYM0yVuJxcsHEYBSB6tV/view?usp=sharing
+### ผลการ Test
+![](https://drive.google.com/uc?export=view&id=1L79HH7m8mmVVtHEMYOxts7EycLxB1nhw)
 ### Link ของ Play Store
 https://play.google.com/store/apps/details?id=finalproject.kmitl.chanapat58070024.mymeme
