@@ -42,7 +42,7 @@ request
 ### Video
 https://youtu.be/E1M_1B7sZPQ
 ### Link ของไฟล์ APK
-https://drive.google.com/a/it.kmitl.ac.th/file/d/1gYuSxRPfWj3ggYM0yVuJxcsHEYBSB6tV/view?usp=sharing
+https://drive.google.com/file/d/1xEID_2PJxRFXMGhwMohf52kXyxgj70gw/view?usp=sharing
 ### ผลการ Test
 ![](https://drive.google.com/uc?export=view&id=1L79HH7m8mmVVtHEMYOxts7EycLxB1nhw)
 ### Link ของ Play Store
